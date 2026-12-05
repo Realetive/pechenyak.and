@@ -1,0 +1,27 @@
+{
+  "name": "carpet-calc",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Калькулятор раскладки ковра из октагонов и пятачков",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5174",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4174",
+    "check": "tsx scripts/check.ts"
+  },
+  "dependencies": {
+    "polygon-clipping": "^0.15.7",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.1"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.local
+.DS_Store
+*.log
+
+# Local reference photos (the app uses public/samples)
+Unknown-*.jpg
